@@ -1,0 +1,25 @@
+Research Question 1: What is the frequently consumed water type - bottled, tap or filtered for students in sample survey?
+Rationale: This helps to further analyze the cost and sustainability of bottle water consumption by the lunsford analytics.
+
+                                                   The FREQ Procedure
+
+Table of Age by Water Type
+
+Frequency
+
+Age |   Bottled |  Filtered |       Tap |      Total
+----+-----------+-----------+-----------+-----------
+18  |         1 |         1 |         3 |          5
+----+-----------+-----------+-----------+-----------
+19  |         9 |         1 |         6 |         16
+----+-----------+-----------+-----------+-----------
+20  |         3 |         0 |         0 |          3
+----+-----------+-----------+-----------+-----------
+21  |         6 |         0 |         2 |          8
+----+-----------+-----------+-----------+-----------
+Total |        19 |         2 |        11 |         32
+
+
+Majority of students prefer to drink bottled water, followed by filtered water and tap water.
+If university plans to set Green Goals, then it should look into discouraging bottle water consumption and perhaps set up water fountains for tap water.
+The distribution among age is relatively uniform, except for 20 year old age group which may be a result of data collection errors.

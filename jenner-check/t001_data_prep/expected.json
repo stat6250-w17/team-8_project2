@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T01:35:00Z",
+  "_captured_run_id": "r_68e9e63a90604707bd160455494c00ca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lunsford_combined (16 rows, 11 columns).",
+    "NOTE: Wrote lunsford_analytic_tmp (17 rows, 13 columns).",
+    "NOTE: Wrote lunsford_analytic_file_OBS_sort (17 rows, 13 columns).",
+    "NOTE: FORMAT $First_fmt defined (6 ranges).",
+    "NOTE: PROC PRINT completed: 17 observations printed, 13 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

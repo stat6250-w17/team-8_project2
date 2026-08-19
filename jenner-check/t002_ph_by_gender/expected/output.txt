@@ -1,0 +1,14 @@
+Research Question: What is the average favor drinking water pH level of the students for the test for female and male respectively?
+Rationale: If the research finds that the pH level is about 7 for both male and female group, we can assume that the test is the fair test so that the test is somehow reasonable.
+                                                   Table of pH Level
+
+
+Gender  Frequency    pH
+------  ---------  ----
+M               5  6.22
+F               9  5.87
+
+
+We can find that the average pH level for male is 6.05, where pH level for female is 5.88.
+The ideal pH average result should be about 7, so we can tell that the test groups are not fairly selected.
+Furthermore, the test group profile is skewed where the testers have 102 female and 22 male, further investigation should be performed for the skewed profile and the bias group selection.

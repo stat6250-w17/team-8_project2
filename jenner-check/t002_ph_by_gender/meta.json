@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ph_by_gender",
+  "source_file": "STAT6250-01_w17-team-8_project2_data_analysis_by_BF.sas",
+  "source_blob_sha": "7feefa06483e96a16e2bbeacffb136e53b7b3c44",
+  "source_commit": "653ff4d65c2a473ef97996a7091cdaf818e81586",
+  "notes": "Research Question 1 (average pH by Gender) unchanged: proc means (class Gender, mean, noprint) -> proc sort descending pH -> proc print with id/label. The %include of the sibling data-prep file was replaced with a small inline rebuild of lunsford_analytic_file (OBS/Gender/Age/FavBotWatBrand/pH/Water_Type) from a real excerpt of lunsford.xls joined against Water_PH_Dataset.xls by brand, since Jenner bundles have no filesystem outside the bundle."
+}

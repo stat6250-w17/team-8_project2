@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_brand_gender_crosslist",
+  "source_file": "STAT6250-01_w17-team-8_project2_data_analysis_by_PT.sas",
+  "source_blob_sha": "7087b0d8338615cf23724212a9ecf5ed266f5014",
+  "source_commit": "653ff4d65c2a473ef97996a7091cdaf818e81586",
+  "notes": "Research Question 2 (favorite brand by gender) unchanged: proc format ($First_fmt) + proc freq with tables Gender*First / crosslist and the format applied, exactly as authored. The %include of the sibling data-prep file was replaced with a real excerpt of lunsford.xls + lunsford2.xls (OBS/Gender/First) inlined as datalines."
+}
