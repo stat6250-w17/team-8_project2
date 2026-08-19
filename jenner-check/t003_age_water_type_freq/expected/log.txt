@@ -1,0 +1,20 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $UsuallyDrink defined (3 ranges).
+NOTE: DATA lunsford_analytic_file
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: Read 34 rows from DATALINES.
+NOTE: Wrote lunsford_analytic_file (34 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1: What is the frequently consumed water type - bottled, tap or filtered for students in sample survey?.
+NOTE: Option TITLE2 changed to Rationale: This helps to further analyze the cost and sustainability of bottle water consumption by the lunsford analytics..
+NOTE: Option FOOTNOTE1 changed to Majority of students prefer to drink bottled water, followed by filtered water and tap water..
+NOTE: Option FOOTNOTE2 changed to If university plans to set Green Goals, then it should look into discouraging bottle water consumption and perhaps set up water fountains for tap water..
+NOTE: Option FOOTNOTE3 changed to The distribution among age is relatively uniform, except for 20 year old age group which may be a result of data collection errors..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

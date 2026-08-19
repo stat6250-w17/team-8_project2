@@ -1,0 +1,26 @@
+                        Research Question 2: What is the most favorite brand for female & male?
+                     Rationale:This question is showing difference between female& male preference
+
+                                                   The FREQ Procedure
+
+Table of Gender by First
+
+Gender      First       Frequency    Percent    Row Pct    Col Pct
+----------------------------------------------------------------
+F           Aquafina            2      8.00     10.53    100.00
+F           Deer Park            3     12.00     15.79     60.00
+F           Paree               8     32.00     42.11     80.00
+F           Dasani              2      8.00     10.53    100.00
+F           Fiji                4     16.00     21.05     66.67
+M           Aquafina            0      0.00      0.00      0.00
+M           Deer Park            2      8.00     33.33     40.00
+M           Paree               2      8.00     33.33     20.00
+M           Dasani              0      0.00      0.00      0.00
+M           Fiji                2      8.00     33.33     33.33
+
+Total Frequency = 25
+
+
+Aquafina is a favorite brand and Followed by Fiji for both gender. 5.85 % differance for female and 1.95% for male
+As we can see most attendence was from female so need to separate the favourite men taste as well
+Next analysis can show if the second favourite taste for women and men are close or not

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w17-team-8_project2_data_preparation.sas",
+  "source_blob_sha": "53d89384e9d8400a1e4c3f27b61b52238720d98f",
+  "source_commit": "653ff4d65c2a473ef97996a7091cdaf818e81586",
+  "notes": "Data-prep pipeline unchanged (dedup sorts, vertical combine of lunsford+lunsford2, FavBotWatBrand merge with Water_PH_Dataset, formats). Only the proc http/proc import fetch of the three .xls files was replaced with inline DATALINES excerpts (~10, 6, 7 rows) taken verbatim from the repo's own lunsford.xls/lunsford2.xls/Water_PH_Dataset.xls, since Jenner bundles run with no outbound network. Added a trailing PROC PRINT of the merged analytic file so the run produces visible output."
+}

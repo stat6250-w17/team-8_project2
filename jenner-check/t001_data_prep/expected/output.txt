@@ -1,0 +1,21 @@
+                                     lunsford_analytic_file (jenner-check excerpt)
+
+  Obs  OBS  Gender  Age  Class  UsuallyDrink  FavBotWatBrand  First  Second   pH  Water_Type  Ideal_pH_level  ORP      Water_Type_2
+    1    1  F        18  F      F             DEER PARK       C      A       6.3  Regular     y               450  Spring Water
+    2    2  F        18  F      T             NONE            C      A       6.5  Regular     y                 .  Purified Water
+    3    4  F        18  F      T             AQUAFINA        C      B         5  Acidic      n               430  Filtered Water
+    4   10  F        35  O      T             FIJI            C      A         7  Regular     y               274  Spring Water
+    5   17  F        22  O      B             KIRKLAND        C      A       7.5  Alkaline    y                 .  Spring Water
+    6   32  M        22  SR     F             FIJI            B      C         7  Regular     y               274  Spring Water
+    7   57  M        18  F      B             NESTLES         C      D       6.5  Regular     y                 .  Purified Water
+    8   61  F        48  O      B             DASANI          B      A       4.5  Acidic      n               378  Purified Water
+    9   87  F        40  O      B             PERRIER         D      A       6.5  Regular     y                 .  Purified Water
+   10   87  F        40  O      B             PERRIER WATER   D      A       5.5  Acidic      n               400  Spring Waterpark
+   11   96  F        21  SR     B             KIRKLAND        A      D       7.5  Alkaline    y                 .  Spring Water
+   12  110  F         9  O      B             AQUAFINA        A      F         5  Acidic      n               430  Filtered Water
+   13  113  F        19  SO     F             DEER PARK       F      S       6.3  Regular     y               450  Spring Water
+   14  116  F        21  J      B             NESTLE          F      S       6.5  Regular     y                 .  Purified Water
+   15  119  F        21  SR     T             DASANI          F      A       4.5  Acidic      n               378  Purified Water
+   16  122  F        21  SR     F             DASANI          A      F       4.5  Acidic      n               378  Purified Water
+   17  125  M        21  SR     B             DEER PARK       F      A       6.3  Regular     y               450  Spring Water
+

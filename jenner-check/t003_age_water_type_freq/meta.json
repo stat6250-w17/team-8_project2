@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_age_water_type_freq",
+  "source_file": "STAT6250-01_w17-team-8_project2_data_analysis_by_IW.sas",
+  "source_blob_sha": "18cdaf8be25a29e5939042d1374786be4762c302",
+  "source_commit": "653ff4d65c2a473ef97996a7091cdaf818e81586",
+  "notes": "Research Question 1 (usually-consumed water type by age) unchanged: proc format ($UsuallyDrink) + proc freq with where/tables/format/label exactly as authored. The %include of the sibling data-prep file was replaced with a real excerpt of lunsford.xls (OBS/Age/UsuallyDrink) inlined as datalines. The proc template ODS customization (which only changes CrossTabFreqs header text) was dropped since Jenner bundles ship no ODS template store; the underlying proc freq cross-tab is untouched."
+}

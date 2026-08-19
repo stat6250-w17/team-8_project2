@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T01:41:00Z",
+  "_captured_run_id": "r_6665a224b2af46a7b81bc5bfd8c2b191",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $UsuallyDrink defined (3 ranges).",
+    "NOTE: Wrote lunsford_analytic_file (34 rows, 3 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

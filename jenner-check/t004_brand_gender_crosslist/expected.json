@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T01:44:00Z",
+  "_captured_run_id": "r_a1120fe8ae51481fb8081222b189d023",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $First_fmt defined (6 ranges).",
+    "NOTE: Wrote lunsford_combined_sorted (25 rows, 3 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

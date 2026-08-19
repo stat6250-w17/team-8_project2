@@ -1,0 +1,20 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $First_fmt defined (6 ranges).
+NOTE: DATA lunsford_combined_sorted
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote lunsford_combined_sorted (25 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 2: What is the most favorite brand for female & male?.
+NOTE: Option TITLE2 changed to Rationale:This question is showing difference between female& male preference.
+NOTE: Option FOOTNOTE1 changed to Aquafina is a favorite brand and Followed by Fiji for both gender. 5.85 % differance for female and 1.95% for male.
+NOTE: Option FOOTNOTE2 changed to As we can see most attendence was from female so need to separate the favourite men taste as well.
+NOTE: Option FOOTNOTE3 changed to Next analysis can show if the second favourite taste for women and men are close or not.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
